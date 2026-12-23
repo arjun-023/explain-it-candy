@@ -10,5 +10,8 @@ Adapts to how you learn.
 Comes in different flavours.
 Stops working during exams, so no cheating.
 
+Gives a quick recap before you sleep.
+
 Made by: Arjun
-Version 1
+
+
